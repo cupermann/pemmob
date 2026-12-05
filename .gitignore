@@ -1,11 +1,20 @@
+
+// =========================================================
+# SDK AND DEVELOPMENT TOOLS
+# =========================================================
+
 /*/Android/*
 Android/*
 flutter/*
 */flutter/*
-.idea
+flutter
 commandlinetools-linux-11076708_latest.zip
 flutter_linux_3.24.3-stable.tar.xz
-flutter
+
+# =========================================================
+# PRAKTIKUM PEMROGRAMAN MOBILE
+# =========================================================
+
 pert*/*/.dart_tool/*
 pert*/.idea/*
 pert*/*/linux/*
@@ -19,12 +28,30 @@ pert*/*/android/*
 pert*/*/backend/db/*
 
 # =========================================================
-# SECRET / PRIVATE FILES
+# FIXORA MOBILE ANDROID SOURCE
+# =========================================================
+
+!/fixora_mobile/android/
+!/fixora_mobile/android/**
+
+# =========================================================
+# FIXORA BACKUP
+# =========================================================
+
+/fixora_backup_*/
+/fixora_mobile_backup_*/
+
+# =========================================================
+# SECRET AND PRIVATE FILES
 # =========================================================
 
 .env
 .env.*
 !.env.example
+
+credentials.json
+service-account.json
+secrets.json
 
 *.jks
 *.keystore
@@ -32,14 +59,69 @@ pert*/*/backend/db/*
 *.key
 *.p12
 
-**/android/key.properties
-**/android/local.properties
+key.properties
+local.properties
 
-credentials.json
-**/credentials.json
+# =========================================================
+# PYTHON AND FASTAPI BACKEND
+# =========================================================
 
-service-account.json
-**/service-account.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+backend/uploads/
 
-secrets.json
-**/secrets.json
+# =========================================================
+# FLUTTER GENERATED FILES
+# =========================================================
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+
+# =========================================================
+# ANDROID GENERATED FILES
+# =========================================================
+
+.gradle/
+.kotlin/
+.cxx/
+
+**/android/**/build/
+**/android/**/GeneratedPluginRegistrant.java
+
+# =========================================================
+# IDE CONFIGURATION
+# =========================================================
+
+.idea/
+.vscode/
+
+# =========================================================
+# DATABASE AND STORAGE BACKUP
+# =========================================================
+
+*.sql
+*.sql.partial
+*.sql.gz
+*.tar.gz
+
+# =========================================================
+# OPERATING SYSTEM AND LOG FILES
+# =========================================================
+
+.DS_Store
+Thumbs.db
+*.log

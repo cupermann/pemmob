@@ -1,0 +1,21 @@
+# Optional API-only stack. Do not start another MariaDB.
+services:
+  api:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      DB_HOST: ${FIXORA_DB_SERVICE:-db}
+      DB_PORT: '3306'
+      UPLOAD_DIR: /uploads
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - type: bind
+        source: ${FIXORA_STORAGE_HOST:?Set exact existing Laravel storage/app/public mount}
+        target: /uploads
+    networks: [existing_web]
+    restart: unless-stopped
+networks:
+  existing_web:
+    external: true
+    name: ${FIXORA_WEB_NETWORK:?Set actual network of existing Fixora web Compose}
